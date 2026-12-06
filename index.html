@@ -90,6 +90,10 @@ input,select,textarea{background:#0a1b30;color:#f4f8ff;border-color:#3a5875}inpu
 .developer-name{font-size:clamp(25px,5vw,42px);font-weight:900;letter-spacing:1px;text-shadow:0 4px 0 #07506b,0 8px 18px #0009}.developer-role{color:#f5d58c;font-weight:300;font-size:16px}.developer-contact{margin-top:14px;line-height:2;color:#eef8ff;overflow-wrap:anywhere}
 .theme-custom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.theme-custom label{background:#10243c;border:1px solid #31516e;border-radius:12px;padding:10px;color:#eef7ff}.theme-custom input[type=color]{height:42px;padding:3px;margin-top:5px}
 @media(max-width:580px){.developer-hero{grid-template-columns:110px 1fr;gap:12px;padding:12px}.developer-hero img{aspect-ratio:3/4}.developer-name{font-size:24px}.developer-role{font-size:12px}}
+
+/* DWD v4.4 scroll fix: keep the document vertically scrollable in Android WebView. */
+html{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto;}
+body{min-height:100vh;height:auto;overflow-x:hidden;overflow-y:visible;-webkit-overflow-scrolling:touch;}
 </style>
 </head>
 <body>

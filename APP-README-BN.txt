@@ -1,4 +1,4 @@
-DWD Solution / MPR SQUAD™ Daily Work Details — Source v4.3
+DWD Solution / MPR SQUAD™ Daily Work Details — Source v4.4
 
 এই প্যাকেজে করা সংশোধন:
 - হোমপেজে ব্যবহারকারীর সরবরাহ করা DWD/MPR SQUAD ব্যানার যুক্ত।
@@ -7,7 +7,7 @@ DWD Solution / MPR SQUAD™ Daily Work Details — Source v4.3
 - চারটি preset theme রাখা হয়েছে এবং প্রধান, দ্বিতীয়, পটভূমি ও কার্ডের রং custom color picker দিয়ে বদলানোর ব্যবস্থা যুক্ত।
 - লোকেশন সারাংশে শুধু ওই স্থানের বিল ও Duty রেকর্ডের কাজের সময়/দিন দেখানো হয়; ব্যক্তিগত খরচ বাদ।
 - মেনু পুনর্বিন্যাস: Home, Office Contract (Mobile Bill, Salary, Bonus/Other), Stock Materials Notes, Settings/Developer, PDF/Report, Backup/Restore।
-- Android launcher label DWD Solution; versionCode 43 / versionName 4.3।
+- Android launcher label DWD – Daily Work Details; versionCode 44 / versionName 4.4।
 - বিদ্যমান Duty/Leave, Expense, Person, Bill, Pay, Notes, Backup/Restore, PDF/Print, QR/Social, navigation ও অন্যান্য মডিউল সোর্সে অক্ষুণ্ণ রাখা হয়েছে।
 
 যাচাই:

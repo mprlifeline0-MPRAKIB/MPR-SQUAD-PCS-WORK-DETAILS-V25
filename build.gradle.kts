@@ -10,8 +10,8 @@ android {
         applicationId = "com.mprlifeline.pcs"
         minSdk = 23
         targetSdk = 35
-        versionCode = 43
-        versionName = "4.3"
+        versionCode = 44
+        versionName = "4.4"
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

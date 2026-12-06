@@ -19,3 +19,10 @@ DWD Solution / MPR SQUAD™ Daily Work Details — Source v4.3
 গুরুত্বপূর্ণ:
 - এই ZIP হলো সংশোধিত source package, পরীক্ষিত APK নয়।
 - আগের সকল ডেটা ও ফিচার অক্ষুণ্ণ রাখার লক্ষ্য নেওয়া হয়েছে; তবে বাস্তব ডিভাইসে সম্পূর্ণ regression test ছাড়া শতভাগ কার্যকারিতার নিশ্চয়তা দেওয়া যাবে না।
+
+
+v4.4 Launcher Icon Update:
+- সরবরাহ করা DWD/MPR SQUAD পোস্টারটি launcher icon হিসেবে ব্যবহার করা হয়েছে (normal ও round mipmap, পাঁচটি density)।
+- Launcher label: DWD – Daily Work Details।
+- versionCode 44 / versionName 4.4।
+- Source update সম্পন্ন; APK build ও Android device install test এখনো যাচাই করা হয়নি।
